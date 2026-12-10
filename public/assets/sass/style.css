@@ -11870,15 +11870,15 @@ Responsive Menu Css
   margin-right: 7px;
   color: var(--primary-color-1);
 }
-/* Funciones del sitio en viñetas (features en projects-data): 2 columnas, 1 en tarjetas angostas */
+/* Funciones del sitio en viñetas (features en projects-data) */
 .projects__card-features {
   list-style: none;
   margin: 0 0 24px 0;
   padding: 0;
   display: grid;
-  /* columnas al ancho del texto para que "Optimización SEO para buscadores" quepa en una línea */
-  grid-template-columns: repeat(2, minmax(0, max-content));
-  gap: 10px 32px;
+  /* una sola columna: las viñetas quedan alineadas igual en todas las tarjetas */
+  grid-template-columns: 1fr;
+  gap: 10px;
   align-content: start;
   flex-grow: 1;
 }
@@ -11902,11 +11902,6 @@ Responsive Menu Css
   font-size: 10px;
   color: var(--primary-color-1);
   background: rgba(14, 89, 242, 0.08);
-}
-@media (min-width: 768px) and (max-width: 991px), (max-width: 420px) {
-  .projects__card-features {
-    grid-template-columns: 1fr;
-  }
 }
 .projects__card-link {
   font-family: var(--heading-font);
