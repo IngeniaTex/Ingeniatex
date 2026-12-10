@@ -33,7 +33,11 @@ const Projects = () => {
                                     {project.location && (
                                         <span className="projects__card-location"><i className="fas fa-map-marker-alt"></i>{project.location}</span>
                                     )}
-                                    <p>{project.description}</p>
+                                    <ul className="projects__card-features">
+                                        {project.features.map((feature) => (
+                                            <li key={feature}><i className="fas fa-check"></i>{feature}</li>
+                                        ))}
+                                    </ul>
                                     {project.url && (
                                         <span className="projects__card-link">Visitar sitio<i className="fas fa-arrow-right"></i></span>
                                     )}
