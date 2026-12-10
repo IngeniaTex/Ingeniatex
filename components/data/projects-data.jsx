@@ -26,10 +26,10 @@ const projectsData = [
     },
     {
       id: 'cirugia-merida',
-      name: 'Dr. Joel Dorantes',
+      name: 'Cirugía Mérida',
       category: 'Cirujano general',
       location: 'Mérida, Yucatán',
-      description: 'Sitio para un cirujano general: padecimientos que atiende, cirugía laparoscópica, dietas especiales, indicaciones de ingreso y cuidados postoperatorios, y agenda de citas.',
+      description: 'Sitio para un cirujano general: información médica de cada padecimiento (vesícula, hernias, reflujo, colitis y más) y de la cirugía laparoscópica, guías para pacientes con dietas, ingreso a cirugía y cuidados postoperatorios, preguntas frecuentes, contacto con ubicación del consultorio y citas por WhatsApp.',
       image: cirugiaMerida,
       url: 'https://cirugiamerida.com/',
     },
