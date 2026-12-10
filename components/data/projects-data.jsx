@@ -2,6 +2,7 @@
 // Las imágenes son capturas de cada sitio, en public/assets/img/projects/.
 // location: ciudad del negocio; las demos no llevan.
 import ingeniatex from "../../public/assets/img/projects/ingeniatex.png";
+import cirugiaMerida from "../../public/assets/img/projects/cirugia-merida.png";
 import boka from "../../public/assets/img/projects/boka.png";
 import rodher from "../../public/assets/img/projects/rodher.png";
 import pok from "../../public/assets/img/projects/pok.png";
@@ -22,6 +23,15 @@ const projectsData = [
       description: 'Nuestra página: servicios, paquetes de páginas web y solicitud de cotización en línea.',
       image: ingeniatex,
       url: 'https://www.ingeniatex.com/',
+    },
+    {
+      id: 'cirugia-merida',
+      name: 'Dr. Joel Dorantes',
+      category: 'Cirujano general',
+      location: 'Mérida, Yucatán',
+      description: 'Sitio para un cirujano general: padecimientos que atiende, cirugía laparoscópica, dietas especiales, indicaciones de ingreso y cuidados postoperatorios, y agenda de citas.',
+      image: cirugiaMerida,
+      url: 'https://cirugiamerida.com/',
     },
     {
       id: 'pok-taller',
